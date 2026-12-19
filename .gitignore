@@ -1,0 +1,15 @@
+# Training checkpoints
+BestModel/FinalModel/checkpoint-*/
+
+# Trained model weights
+BestModel/FinalModel/model_state.pt
+*.safetensors
+
+# Original ZIP archive
+nlp_70016_cw-master.zip
+
+# Python caches
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/

@@ -1,0 +1,11 @@
+{
+  "MODEL_NAME": "roberta-large",
+  "cfg": {
+    "lr": 1e-05,
+    "max_length": 320,
+    "dropout": 0.1,
+    "pos_weight_cap": 5.0
+  },
+  "BEST_SEED": 42,
+  "FINAL_THR": 0.3499999999999999
+}
